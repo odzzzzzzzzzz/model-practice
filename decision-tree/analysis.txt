@@ -1,0 +1,71 @@
+DATA
+All appointments: 400 rows, 8 columns
+All: 400 appointments, 91 no-shows (22.75%)
+Train: 280 appointments, 64 no-shows (22.86%)
+Test: 120 appointments, 27 no-shows (22.50%)
+
+MODEL
+Inputs: lead_time_days, prior_no_shows, age, distance_miles, sms_reminder, new_patient, appointment_hour
+Actual tree depth: 3
+Node 0: sms_reminder <= 0.5
+  Yes
+    Node 1: prior_no_shows <= 0.5
+      Yes
+        Node 2: lead_time_days <= 21
+          Yes
+            Leaf 3: predicts checked-in
+          No
+            Leaf 4: predicts no-show
+      No
+        Node 5: lead_time_days <= 11.5
+          Yes
+            Leaf 6: predicts no-show
+          No
+            Leaf 7: predicts no-show
+  No
+    Node 8: prior_no_shows <= 1.5
+      Yes
+        Node 9: age <= 18.5
+          Yes
+            Leaf 10: predicts checked-in
+          No
+            Leaf 11: predicts checked-in
+      No
+        Node 12: age <= 39.5
+          Yes
+            Leaf 13: predicts no-show
+          No
+            Leaf 14: predicts checked-in
+
+HELD-OUT TEST PERFORMANCE AND VALUE
+Baseline: TN=93, FP=0, FN=27, TP=0
+  Accuracy: 77.50%
+  No-show precision: 0.00% (undefined, reported as 0)
+  No-show recall: 0.00%
+  Total value: -$3,240.00
+  Value per appointment: -$27.00
+v1: TN=79, FP=14, FN=6, TP=21
+  Accuracy: 83.33%
+  No-show precision: 60.00%
+  No-show recall: 77.78%
+  Total value: -$1,560.00
+  Value per appointment: -$13.00
+v1 training accuracy: 85.36%
+v1 test accuracy: 83.33%
+v1 minus baseline on test set: $1,680.00
+v1 minus baseline per appointment: $14.00
+
+ANNUAL PROJECTION (5,000 appointments assumed)
+Baseline: -$135,000.00
+v1: -$65,000.00
+v1 minus baseline: $70,000.00
+
+UPCOMING APPOINTMENTS
+D
+  Path: sms_reminder: 0 <= 0.5 -> prior_no_shows: 1 > 0.5 -> lead_time_days: 21 > 11.5
+  Leaf 7: 18/20 training no-shows
+  Decision: overbook
+E
+  Path: sms_reminder: 1 > 0.5 -> prior_no_shows: 0 <= 1.5 -> age: 61 > 18.5
+  Leaf 11: 1/126 training no-shows
+  Decision: hold
