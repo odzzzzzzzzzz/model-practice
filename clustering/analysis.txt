@@ -1,0 +1,43 @@
+DATA
+Course CSV: 330 members, 7 columns, 3-month averages
+Train: 231 members; test: 99 members; random seed: 42
+Overall mean monthly extras spend: $26.01
+Features: age, visits_per_month, avg_visit_minutes, classes_per_month, months_member, monthly_extras_spend
+Excluded: member_id
+Scaling: standardization fitted on training members only
+
+WITHIN-CLUSTER SUM OF SQUARES
+     train    test
+k                 
+1  1386.00  600.73
+2   950.26  403.62
+3   611.54  284.19
+4   335.99  149.98
+5   310.47  141.39
+6   286.45  132.53
+7   269.59  127.89
+8   254.55  125.66
+Training elbow: k=4; test elbow: k=4
+Test spread reduction vs k=1: 75.03%
+
+TRAINING CENTROIDS (ORIGINAL UNITS)
+              age  visits_per_month  avg_visit_minutes  classes_per_month  months_member  monthly_extras_spend
+segment_id                                                                                                    
+1           27.33              3.04              40.70               0.89           5.76                  8.98
+2           64.16             11.96              46.53               3.87          57.82                 17.36
+3           33.15             16.04              64.46               0.87          30.27                 24.89
+4           42.59              9.44              55.13               6.95          23.97                 47.33
+
+MEMBER ASSIGNMENTS AND OFFERS
+                                        members  spend_under_20  all_member_avg_spend  gets_credit  v1_net  train_members
+segment_id segment                                                                                                       
+1          New light users                   70              59                  9.30         True     185             46
+2          Long-tenured regulars             60              37                 16.35        False       0             45
+3          Frequent long-session users      109              43                 24.60        False       0             79
+4          Group-class regulars              91               1                 46.93        False       0             61
+New member: New light users; credit: yes
+
+MONTHLY NET FROM THE CREDIT
+Train: baseline -855 USD, v1 +110 USD, change +965 USD
+Test: baseline -345 USD, v1 +75 USD, change +420 USD
+All: baseline -1,200 USD, v1 +185 USD, change +1,385 USD

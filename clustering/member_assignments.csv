@@ -1,0 +1,331 @@
+member_id,monthly_extras_spend,split,segment_id,segment,gets_credit,baseline_monthly_net,v1_monthly_net
+50001,38.0,train,4,Group-class regulars,False,-10,0
+50002,56.0,train,4,Group-class regulars,False,-10,0
+50003,36.0,train,2,Long-tenured regulars,False,-10,0
+50004,20.0,test,3,Frequent long-session users,False,-10,0
+50005,22.0,train,3,Frequent long-session users,False,-10,0
+50006,49.0,test,3,Frequent long-session users,False,-10,0
+50007,6.0,test,1,New light users,True,5,5
+50008,16.0,test,3,Frequent long-session users,False,5,0
+50009,21.0,train,1,New light users,True,-10,-10
+50010,18.0,test,2,Long-tenured regulars,False,5,0
+50011,32.0,train,3,Frequent long-session users,False,-10,0
+50012,44.0,train,4,Group-class regulars,False,-10,0
+50013,9.0,train,3,Frequent long-session users,False,5,0
+50014,3.0,train,1,New light users,True,5,5
+50015,13.0,train,2,Long-tenured regulars,False,5,0
+50016,19.0,test,1,New light users,True,5,5
+50017,0.0,test,2,Long-tenured regulars,False,5,0
+50018,5.0,test,1,New light users,True,5,5
+50019,9.0,train,2,Long-tenured regulars,False,5,0
+50020,55.0,train,4,Group-class regulars,False,-10,0
+50021,14.0,train,2,Long-tenured regulars,False,5,0
+50022,46.0,train,4,Group-class regulars,False,-10,0
+50023,0.0,test,2,Long-tenured regulars,False,5,0
+50024,0.0,train,1,New light users,True,5,5
+50025,0.0,test,1,New light users,True,5,5
+50026,8.0,test,3,Frequent long-session users,False,5,0
+50027,14.0,train,3,Frequent long-session users,False,5,0
+50028,25.0,train,1,New light users,True,-10,-10
+50029,48.0,train,4,Group-class regulars,False,-10,0
+50030,17.0,train,2,Long-tenured regulars,False,5,0
+50031,36.0,test,4,Group-class regulars,False,-10,0
+50032,8.0,test,3,Frequent long-session users,False,5,0
+50033,12.0,train,1,New light users,True,5,5
+50034,47.0,test,4,Group-class regulars,False,-10,0
+50035,3.0,train,1,New light users,True,5,5
+50036,32.0,train,3,Frequent long-session users,False,-10,0
+50037,10.0,train,2,Long-tenured regulars,False,5,0
+50038,3.0,train,2,Long-tenured regulars,False,5,0
+50039,29.0,train,4,Group-class regulars,False,-10,0
+50040,49.0,train,4,Group-class regulars,False,-10,0
+50041,56.0,train,4,Group-class regulars,False,-10,0
+50042,44.0,train,3,Frequent long-session users,False,-10,0
+50043,7.0,test,3,Frequent long-session users,False,5,0
+50044,21.0,train,2,Long-tenured regulars,False,-10,0
+50045,36.0,train,3,Frequent long-session users,False,-10,0
+50046,3.0,test,1,New light users,True,5,5
+50047,1.0,test,1,New light users,True,5,5
+50048,37.0,train,3,Frequent long-session users,False,-10,0
+50049,42.0,train,4,Group-class regulars,False,-10,0
+50050,14.0,train,2,Long-tenured regulars,False,5,0
+50051,36.0,train,3,Frequent long-session users,False,-10,0
+50052,32.0,train,3,Frequent long-session users,False,-10,0
+50053,15.0,train,2,Long-tenured regulars,False,5,0
+50054,3.0,train,1,New light users,True,5,5
+50055,22.0,train,3,Frequent long-session users,False,-10,0
+50056,2.0,test,1,New light users,True,5,5
+50057,58.0,train,4,Group-class regulars,False,-10,0
+50058,16.0,test,1,New light users,True,5,5
+50059,21.0,train,3,Frequent long-session users,False,-10,0
+50060,43.0,test,4,Group-class regulars,False,-10,0
+50061,43.0,test,4,Group-class regulars,False,-10,0
+50062,53.0,train,4,Group-class regulars,False,-10,0
+50063,55.0,train,4,Group-class regulars,False,-10,0
+50064,6.0,test,3,Frequent long-session users,False,5,0
+50065,12.0,train,3,Frequent long-session users,False,5,0
+50066,55.0,train,4,Group-class regulars,False,-10,0
+50067,29.0,train,4,Group-class regulars,False,-10,0
+50068,34.0,train,3,Frequent long-session users,False,-10,0
+50069,29.0,train,3,Frequent long-session users,False,-10,0
+50070,28.0,train,3,Frequent long-session users,False,-10,0
+50071,19.0,train,3,Frequent long-session users,False,5,0
+50072,35.0,train,3,Frequent long-session users,False,-10,0
+50073,45.0,train,4,Group-class regulars,False,-10,0
+50074,51.0,test,4,Group-class regulars,False,-10,0
+50075,16.0,train,3,Frequent long-session users,False,5,0
+50076,61.0,test,4,Group-class regulars,False,-10,0
+50077,13.0,test,1,New light users,True,5,5
+50078,9.0,test,1,New light users,True,5,5
+50079,36.0,test,4,Group-class regulars,False,-10,0
+50080,6.0,train,1,New light users,True,5,5
+50081,36.0,train,3,Frequent long-session users,False,-10,0
+50082,24.0,train,3,Frequent long-session users,False,-10,0
+50083,44.0,test,4,Group-class regulars,False,-10,0
+50084,15.0,train,3,Frequent long-session users,False,5,0
+50085,25.0,test,2,Long-tenured regulars,False,-10,0
+50086,11.0,train,2,Long-tenured regulars,False,5,0
+50087,20.0,train,1,New light users,True,-10,-10
+50088,19.0,train,1,New light users,True,5,5
+50089,10.0,train,1,New light users,True,5,5
+50090,39.0,train,3,Frequent long-session users,False,-10,0
+50091,9.0,test,1,New light users,True,5,5
+50092,46.0,train,3,Frequent long-session users,False,-10,0
+50093,32.0,train,4,Group-class regulars,False,-10,0
+50094,47.0,test,4,Group-class regulars,False,-10,0
+50095,21.0,test,2,Long-tenured regulars,False,-10,0
+50096,52.0,train,4,Group-class regulars,False,-10,0
+50097,28.0,train,3,Frequent long-session users,False,-10,0
+50098,15.0,train,3,Frequent long-session users,False,5,0
+50099,15.0,train,3,Frequent long-session users,False,5,0
+50100,29.0,train,3,Frequent long-session users,False,-10,0
+50101,21.0,train,2,Long-tenured regulars,False,-10,0
+50102,0.0,test,1,New light users,True,5,5
+50103,49.0,train,4,Group-class regulars,False,-10,0
+50104,55.0,train,4,Group-class regulars,False,-10,0
+50105,15.0,train,3,Frequent long-session users,False,5,0
+50106,14.0,train,3,Frequent long-session users,False,5,0
+50107,58.0,train,4,Group-class regulars,False,-10,0
+50108,3.0,train,2,Long-tenured regulars,False,5,0
+50109,37.0,test,3,Frequent long-session users,False,-10,0
+50110,31.0,test,3,Frequent long-session users,False,-10,0
+50111,15.0,test,1,New light users,True,5,5
+50112,42.0,test,4,Group-class regulars,False,-10,0
+50113,17.0,train,2,Long-tenured regulars,False,5,0
+50114,24.0,test,4,Group-class regulars,False,-10,0
+50115,25.0,test,3,Frequent long-session users,False,-10,0
+50116,42.0,train,3,Frequent long-session users,False,-10,0
+50117,58.0,test,4,Group-class regulars,False,-10,0
+50118,33.0,train,4,Group-class regulars,False,-10,0
+50119,13.0,test,3,Frequent long-session users,False,5,0
+50120,14.0,test,3,Frequent long-session users,False,5,0
+50121,64.0,train,4,Group-class regulars,False,-10,0
+50122,21.0,train,3,Frequent long-session users,False,-10,0
+50123,58.0,train,4,Group-class regulars,False,-10,0
+50124,18.0,train,3,Frequent long-session users,False,5,0
+50125,0.0,test,1,New light users,True,5,5
+50126,21.0,train,1,New light users,True,-10,-10
+50127,52.0,test,4,Group-class regulars,False,-10,0
+50128,38.0,train,4,Group-class regulars,False,-10,0
+50129,1.0,train,3,Frequent long-session users,False,5,0
+50130,4.0,train,1,New light users,True,5,5
+50131,7.0,train,2,Long-tenured regulars,False,5,0
+50132,16.0,train,3,Frequent long-session users,False,5,0
+50133,59.0,test,4,Group-class regulars,False,-10,0
+50134,18.0,train,2,Long-tenured regulars,False,5,0
+50135,13.0,train,1,New light users,True,5,5
+50136,11.0,train,2,Long-tenured regulars,False,5,0
+50137,42.0,train,4,Group-class regulars,False,-10,0
+50138,11.0,test,2,Long-tenured regulars,False,5,0
+50139,19.0,train,3,Frequent long-session users,False,5,0
+50140,0.0,test,1,New light users,True,5,5
+50141,17.0,test,1,New light users,True,5,5
+50142,7.0,train,1,New light users,True,5,5
+50143,17.0,train,2,Long-tenured regulars,False,5,0
+50144,26.0,test,3,Frequent long-session users,False,-10,0
+50145,31.0,test,3,Frequent long-session users,False,-10,0
+50146,20.0,test,3,Frequent long-session users,False,-10,0
+50147,29.0,train,1,New light users,True,-10,-10
+50148,21.0,test,2,Long-tenured regulars,False,-10,0
+50149,16.0,train,3,Frequent long-session users,False,5,0
+50150,0.0,train,2,Long-tenured regulars,False,5,0
+50151,17.0,train,3,Frequent long-session users,False,5,0
+50152,24.0,train,2,Long-tenured regulars,False,-10,0
+50153,34.0,test,4,Group-class regulars,False,-10,0
+50154,34.0,train,4,Group-class regulars,False,-10,0
+50155,36.0,train,3,Frequent long-session users,False,-10,0
+50156,37.0,train,4,Group-class regulars,False,-10,0
+50157,8.0,train,3,Frequent long-session users,False,5,0
+50158,35.0,train,3,Frequent long-session users,False,-10,0
+50159,25.0,train,2,Long-tenured regulars,False,-10,0
+50160,0.0,train,1,New light users,True,5,5
+50161,58.0,train,4,Group-class regulars,False,-10,0
+50162,29.0,train,2,Long-tenured regulars,False,-10,0
+50163,4.0,train,2,Long-tenured regulars,False,5,0
+50164,53.0,test,4,Group-class regulars,False,-10,0
+50165,24.0,test,2,Long-tenured regulars,False,-10,0
+50166,14.0,train,3,Frequent long-session users,False,5,0
+50167,10.0,train,3,Frequent long-session users,False,5,0
+50168,35.0,train,4,Group-class regulars,False,-10,0
+50169,69.0,test,4,Group-class regulars,False,-10,0
+50170,19.0,train,3,Frequent long-session users,False,5,0
+50171,39.0,train,2,Long-tenured regulars,False,-10,0
+50172,40.0,train,3,Frequent long-session users,False,-10,0
+50173,12.0,test,3,Frequent long-session users,False,5,0
+50174,66.0,test,4,Group-class regulars,False,-10,0
+50175,10.0,train,3,Frequent long-session users,False,5,0
+50176,15.0,test,1,New light users,True,5,5
+50177,34.0,test,3,Frequent long-session users,False,-10,0
+50178,33.0,test,3,Frequent long-session users,False,-10,0
+50179,5.0,train,1,New light users,True,5,5
+50180,33.0,train,3,Frequent long-session users,False,-10,0
+50181,18.0,test,3,Frequent long-session users,False,5,0
+50182,35.0,train,3,Frequent long-session users,False,-10,0
+50183,41.0,test,4,Group-class regulars,False,-10,0
+50184,78.0,train,4,Group-class regulars,False,-10,0
+50185,40.0,test,3,Frequent long-session users,False,-10,0
+50186,17.0,train,1,New light users,True,5,5
+50187,0.0,train,1,New light users,True,5,5
+50188,1.0,train,1,New light users,True,5,5
+50189,22.0,train,3,Frequent long-session users,False,-10,0
+50190,45.0,train,3,Frequent long-session users,False,-10,0
+50191,52.0,train,4,Group-class regulars,False,-10,0
+50192,2.0,train,1,New light users,True,5,5
+50193,49.0,train,4,Group-class regulars,False,-10,0
+50194,69.0,train,4,Group-class regulars,False,-10,0
+50195,54.0,train,4,Group-class regulars,False,-10,0
+50196,8.0,train,2,Long-tenured regulars,False,5,0
+50197,8.0,test,1,New light users,True,5,5
+50198,13.0,train,1,New light users,True,5,5
+50199,9.0,train,1,New light users,True,5,5
+50200,11.0,train,1,New light users,True,5,5
+50201,30.0,train,4,Group-class regulars,False,-10,0
+50202,69.0,train,4,Group-class regulars,False,-10,0
+50203,7.0,train,2,Long-tenured regulars,False,5,0
+50204,22.0,test,1,New light users,True,-10,-10
+50205,18.0,train,3,Frequent long-session users,False,5,0
+50206,25.0,train,2,Long-tenured regulars,False,-10,0
+50207,18.0,train,2,Long-tenured regulars,False,5,0
+50208,27.0,train,2,Long-tenured regulars,False,-10,0
+50209,0.0,train,1,New light users,True,5,5
+50210,33.0,test,3,Frequent long-session users,False,-10,0
+50211,35.0,test,2,Long-tenured regulars,False,-10,0
+50212,39.0,train,3,Frequent long-session users,False,-10,0
+50213,0.0,train,1,New light users,True,5,5
+50214,55.0,train,4,Group-class regulars,False,-10,0
+50215,20.0,train,1,New light users,True,-10,-10
+50216,0.0,train,1,New light users,True,5,5
+50217,35.0,train,2,Long-tenured regulars,False,-10,0
+50218,76.0,train,4,Group-class regulars,False,-10,0
+50219,2.0,train,3,Frequent long-session users,False,5,0
+50220,42.0,test,3,Frequent long-session users,False,-10,0
+50221,5.0,train,1,New light users,True,5,5
+50222,2.0,train,2,Long-tenured regulars,False,5,0
+50223,2.0,test,2,Long-tenured regulars,False,5,0
+50224,0.0,test,1,New light users,True,5,5
+50225,12.0,train,2,Long-tenured regulars,False,5,0
+50226,32.0,train,3,Frequent long-session users,False,-10,0
+50227,41.0,train,3,Frequent long-session users,False,-10,0
+50228,25.0,test,3,Frequent long-session users,False,-10,0
+50229,24.0,train,3,Frequent long-session users,False,-10,0
+50230,43.0,train,4,Group-class regulars,False,-10,0
+50231,17.0,train,3,Frequent long-session users,False,5,0
+50232,26.0,test,3,Frequent long-session users,False,-10,0
+50233,29.0,test,3,Frequent long-session users,False,-10,0
+50234,9.0,train,2,Long-tenured regulars,False,5,0
+50235,15.0,train,1,New light users,True,5,5
+50236,60.0,train,4,Group-class regulars,False,-10,0
+50237,36.0,train,4,Group-class regulars,False,-10,0
+50238,14.0,test,2,Long-tenured regulars,False,5,0
+50239,0.0,train,1,New light users,True,5,5
+50240,8.0,train,3,Frequent long-session users,False,5,0
+50241,0.0,train,1,New light users,True,5,5
+50242,11.0,train,3,Frequent long-session users,False,5,0
+50243,22.0,train,2,Long-tenured regulars,False,-10,0
+50244,16.0,train,1,New light users,True,5,5
+50245,10.0,train,1,New light users,True,5,5
+50246,23.0,train,2,Long-tenured regulars,False,-10,0
+50247,33.0,train,4,Group-class regulars,False,-10,0
+50248,30.0,train,3,Frequent long-session users,False,-10,0
+50249,14.0,train,2,Long-tenured regulars,False,5,0
+50250,31.0,train,3,Frequent long-session users,False,-10,0
+50251,4.0,test,2,Long-tenured regulars,False,5,0
+50252,51.0,train,4,Group-class regulars,False,-10,0
+50253,11.0,train,3,Frequent long-session users,False,5,0
+50254,31.0,test,4,Group-class regulars,False,-10,0
+50255,43.0,train,4,Group-class regulars,False,-10,0
+50256,67.0,train,4,Group-class regulars,False,-10,0
+50257,25.0,test,1,New light users,True,-10,-10
+50258,25.0,train,4,Group-class regulars,False,-10,0
+50259,29.0,train,3,Frequent long-session users,False,-10,0
+50260,47.0,train,3,Frequent long-session users,False,-10,0
+50261,27.0,test,1,New light users,True,-10,-10
+50262,1.0,train,1,New light users,True,5,5
+50263,10.0,test,1,New light users,True,5,5
+50264,18.0,train,2,Long-tenured regulars,False,5,0
+50265,23.0,train,3,Frequent long-session users,False,-10,0
+50266,21.0,train,2,Long-tenured regulars,False,-10,0
+50267,30.0,train,2,Long-tenured regulars,False,-10,0
+50268,36.0,train,3,Frequent long-session users,False,-10,0
+50269,4.0,train,2,Long-tenured regulars,False,5,0
+50270,16.0,train,3,Frequent long-session users,False,5,0
+50271,40.0,train,4,Group-class regulars,False,-10,0
+50272,11.0,test,2,Long-tenured regulars,False,5,0
+50273,58.0,test,4,Group-class regulars,False,-10,0
+50274,0.0,train,1,New light users,True,5,5
+50275,29.0,train,3,Frequent long-session users,False,-10,0
+50276,42.0,test,4,Group-class regulars,False,-10,0
+50277,36.0,train,3,Frequent long-session users,False,-10,0
+50278,6.0,train,1,New light users,True,5,5
+50279,9.0,test,3,Frequent long-session users,False,5,0
+50280,27.0,train,4,Group-class regulars,False,-10,0
+50281,0.0,train,1,New light users,True,5,5
+50282,44.0,test,4,Group-class regulars,False,-10,0
+50283,30.0,train,2,Long-tenured regulars,False,-10,0
+50284,64.0,train,4,Group-class regulars,False,-10,0
+50285,0.0,train,1,New light users,True,5,5
+50286,8.0,train,3,Frequent long-session users,False,5,0
+50287,21.0,train,1,New light users,True,-10,-10
+50288,24.0,train,4,Group-class regulars,False,-10,0
+50289,42.0,train,3,Frequent long-session users,False,-10,0
+50290,43.0,test,4,Group-class regulars,False,-10,0
+50291,0.0,test,2,Long-tenured regulars,False,5,0
+50292,63.0,train,4,Group-class regulars,False,-10,0
+50293,9.0,train,1,New light users,True,5,5
+50294,37.0,train,2,Long-tenured regulars,False,-10,0
+50295,35.0,test,4,Group-class regulars,False,-10,0
+50296,19.0,train,4,Group-class regulars,False,5,0
+50297,33.0,train,2,Long-tenured regulars,False,-10,0
+50298,44.0,test,4,Group-class regulars,False,-10,0
+50299,27.0,test,3,Frequent long-session users,False,-10,0
+50300,23.0,train,3,Frequent long-session users,False,-10,0
+50301,29.0,train,3,Frequent long-session users,False,-10,0
+50302,5.0,train,1,New light users,True,5,5
+50303,16.0,train,3,Frequent long-session users,False,5,0
+50304,24.0,train,3,Frequent long-session users,False,-10,0
+50305,28.0,train,2,Long-tenured regulars,False,-10,0
+50306,47.0,train,4,Group-class regulars,False,-10,0
+50307,17.0,test,3,Frequent long-session users,False,5,0
+50308,38.0,train,4,Group-class regulars,False,-10,0
+50309,31.0,train,3,Frequent long-session users,False,-10,0
+50310,14.0,test,2,Long-tenured regulars,False,5,0
+50311,16.0,test,3,Frequent long-session users,False,5,0
+50312,43.0,test,3,Frequent long-session users,False,-10,0
+50313,47.0,train,4,Group-class regulars,False,-10,0
+50314,19.0,train,3,Frequent long-session users,False,5,0
+50315,61.0,train,4,Group-class regulars,False,-10,0
+50316,16.0,test,1,New light users,True,5,5
+50317,38.0,test,4,Group-class regulars,False,-10,0
+50318,22.0,train,3,Frequent long-session users,False,-10,0
+50319,29.0,train,3,Frequent long-session users,False,-10,0
+50320,51.0,test,4,Group-class regulars,False,-10,0
+50321,32.0,train,4,Group-class regulars,False,-10,0
+50322,48.0,train,4,Group-class regulars,False,-10,0
+50323,34.0,test,4,Group-class regulars,False,-10,0
+50324,32.0,train,1,New light users,True,-10,-10
+50325,50.0,train,4,Group-class regulars,False,-10,0
+50326,0.0,train,2,Long-tenured regulars,False,5,0
+50327,4.0,train,1,New light users,True,5,5
+50328,58.0,test,4,Group-class regulars,False,-10,0
+50329,15.0,train,1,New light users,True,5,5
+50330,34.0,train,4,Group-class regulars,False,-10,0
